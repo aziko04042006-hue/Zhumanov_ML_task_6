@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.ruff_cache/
+answer_key/
+
+/.Zhumanov_ML_task_6/
